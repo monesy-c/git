@@ -1,12 +1,35 @@
-﻿# Windows
+# 依赖与虚拟环境
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vite/
+
+# 构建产物
+dist/
+build/
+
+# 环境变量与密钥
+.env
+.env.*
+*.pem
+*.key
+
+# 运行时数据（首次运行 init_db.py 自动生成）
+backend/data/*.db
+*.sqlite
+*.sqlite3
+backend/data/chroma_db/
+backend_rag/data/chroma_db/
+
+# 日志与临时文件
+*.log
+tmp/
+
+# 系统与 IDE
 Thumbs.db
 Desktop.ini
 ehthumbs.db
-
-# VS Code
-.vscode/
 .idea/
-
-# Node
-node_modules/
-dist/
+.vscode/

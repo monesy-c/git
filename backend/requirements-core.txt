@@ -1,0 +1,24 @@
+# ============================================
+# 学途智导 核心依赖（供「一键启动.bat」使用，快速安装）
+#
+# 说明：
+# - 不含 RAG 向量检索所需的重量级依赖（sentence-transformers 会拉取 torch，约 2.5GB）。
+# - 不装这些时，AI 问答会自动降级为内置的本地规则引擎，功能完整可用，不影响使用。
+# - 如需启用真实向量检索，再运行 backend\requirements.txt 完整安装即可。
+# ============================================
+
+fastapi==0.115.0
+uvicorn==0.30.6
+
+sqlalchemy==2.0.35
+
+pydantic==2.9.2
+pydantic-core==2.23.4
+python-multipart==0.0.16
+
+passlib==1.7.4
+bcrypt==4.2.1
+python-jose[cryptography]==3.3.0
+
+python-dotenv==1.0.1
+httpx==0.27.2
